@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* THEMES */
+body.theme-default {
+    --bg: #f4f6fb;
+    --card: #ffffff;
+    --accent: #667eea;
+}
+
+body.theme-blue {
+    --bg: #e8f0ff;
+    --card: #ffffff;
+    --accent: #1e88e5;
+}
+
+body.theme-purple {
+    --bg: #f3e8ff;
+    --card: #ffffff;
+    --accent: #7c3aed;
+}
+
+body.theme-green {
+    --bg: #e8fff3;
+    --card: #ffffff;
+    --accent: #16a34a;
+}
+
+body.theme-red {
+    --bg: #ffe8e8;
+    --card: #ffffff;
+    --accent: #dc2626;
+}
+
+body.theme-orange {
+    --bg: #fff1e6;
+    --card: #ffffff;
+    --accent: #f97316;
+}
+
+body.theme-pink {
+    --bg: #ffe4f0;
+    --card: #ffffff;
+    --accent: #db2777;
+}
+
+body.theme-dark {
+    --bg: #1f2933;
+    --card: #111827;
+    --accent: #38bdf8;
+    color: white;
+}
+
+body.theme-darker {
+    --bg: #0f172a;
+    --card: #020617;
+    --accent: #22d3ee;
+    color: white;
+}
+
+body.theme-black {
+    --bg: #000000;
+    --card: #0a0a0a;
+    --accent: #a855f7;
+    color: white;
+}
+
+body.light {
+    background: var(--bg);
+}
+
+body.dark {
+    background: var(--bg);
+}
+
+.topbar {
+    height: 60px;
+    background: var(--card);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.controls select,
+.controls button {
+    margin-left: 10px;
+    padding: 6px 10px;
+}
+
+/* DASHBOARD */
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: calc(100vh - 60px);
+    gap: 20px;
+    padding: 20px;
+}
+
+.panel {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.panel h3 {
+    margin-bottom: 10px;
+}
+
+.options label {
+    display: block;
+    margin: 6px 0;
+}
+
+input[type="range"] {
+    width: 100%;
+}
+
+.panel button {
+    margin-top: 10px;
+    padding: 10px;
+    background: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#password {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.btns {
+    display: flex;
+    gap: 10px;
+}
+
+.strength {
+    margin-top: 15px;
+}
+
+#strengthBar {
+    height: 8px;
+    width: 0%;
+    background: linear-gradient(90deg, red, yellow, lime);
+    border-radius: 10px;
+}
+
+ul {
+    margin-top: 10px;
+    max-height: 100px;
+    overflow-y: auto;
+}
+
+/* MOBILE */
+@media (max-width: 800px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+}
